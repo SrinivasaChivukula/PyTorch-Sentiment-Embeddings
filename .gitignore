@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Ignore dynamic datasets and embedding models
+tweeteval_sentiment/
+gensim-data/
