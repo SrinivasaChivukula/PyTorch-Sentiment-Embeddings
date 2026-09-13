@@ -1,5 +1,15 @@
 # PyTorch-Sentiment: The Embedding Debate 🥊
 
+[![Open In Colab (Frozen)](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SrinivasaChivukula/PyTorch-Sentiment-Embeddings/blob/main/frozen_embeddings.ipynb)
+[![Open In Colab (Learnable)](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SrinivasaChivukula/PyTorch-Sentiment-Embeddings/blob/main/learnable_embeddings.ipynb)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)
+[![NLP](https://img.shields.io/badge/Domain-NLP%20%26%20Embeddings-blue?style=for-the-badge)](https://github.com/SrinivasaChivukula/PyTorch-Sentiment-Embeddings)
+
+🚀 **Interactive Google Colab Notebooks:**
+- **[Launch Frozen Embeddings Notebook](https://colab.research.google.com/github/SrinivasaChivukula/PyTorch-Sentiment-Embeddings/blob/main/frozen_embeddings.ipynb)**
+- **[Launch Learnable Embeddings Notebook](https://colab.research.google.com/github/SrinivasaChivukula/PyTorch-Sentiment-Embeddings/blob/main/learnable_embeddings.ipynb)**
+
+
 In this deep learning project, I tackled a fundamental NLP question: Is it better to keep pre-trained word embeddings **Frozen** (static), or let them be **Learnable** (fine-tuned) during training?
 
 ### 🥊 The Showdown
